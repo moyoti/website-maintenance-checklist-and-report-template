@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Website Maintenance Report</title>
+  <!-- Starter template by CarePulse. MIT License.
+       Full white-label 4-template pack and automated reports: https://carepulse.moyoti.win
+       Replace all sample values before sending this report to a client. -->
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f4f6f8;
+      color: #1f2933;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 800px;
+      margin: 32px auto;
+      padding: 40px;
+      background: #fff;
+      border: 1px solid #e2e6ea;
+      border-radius: 8px;
+    }
+    header { border-bottom: 2px solid #0f766e; padding-bottom: 20px; }
+    .agency { margin: 0 0 8px; color: #0f766e; font-weight: 700; }
+    h1 { margin: 0 0 16px; font-size: 28px; line-height: 1.2; }
+    h2 { margin: 28px 0 10px; font-size: 18px; }
+    p { margin: 8px 0; }
+    .meta { color: #52606d; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e2e6ea; text-align: left; vertical-align: top; }
+    th { background: #f0fdfa; }
+    tbody th { background: none; font-weight: 600; width: 28%; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .toolbar { display: flex; justify-content: flex-end; margin-bottom: 16px; }
+    button {
+      padding: 10px 16px;
+      border: 0;
+      border-radius: 6px;
+      background: #0f766e;
+      color: #fff;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:focus-visible { outline: 3px solid #1f2933; outline-offset: 2px; }
+    .sample { padding: 10px 12px; background: #fff7d6; border-radius: 6px; }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #e2e6ea; color: #52606d; font-size: 12px; }
+    a { color: #0f766e; }
+    @media (max-width: 600px) {
+      main { margin: 0; padding: 20px; border: 0; border-radius: 0; }
+      th, td { padding: 8px 6px; overflow-wrap: anywhere; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { max-width: none; margin: 0; padding: 0; border: 0; }
+      .toolbar { display: none; }
+      h2 { break-after: avoid; }
+      tr, li { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="toolbar">
+      <button type="button" id="print-report">Print / Save as PDF</button>
+    </div>
+
+    <header>
+      <p class="agency">Your Agency Name</p>
+      <h1>Monthly Website Maintenance Report</h1>
+      <p class="meta"><strong>Client:</strong> Example Client<br>
+        <strong>Website:</strong> example.com<br>
+        <strong>Reporting period:</strong> December 1–31, 2026</p>
+    </header>
+
+    <!-- Remove this notice after replacing the sample data. -->
+    <p class="sample">Sample report — replace these values with your client's data.</p>
+
+    <h2>Summary</h2>
+    <p>The website remained available throughout the month. All scheduled maintenance was completed, and no urgent issues remain.</p>
+
+    <h2>Website health</h2>
+    <table>
+      <thead>
+        <tr><th scope="col">Area</th><th scope="col">Result</th><th scope="col">Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Uptime</th><td>100%</td><td>No recorded downtime.</td></tr>
+        <tr><th scope="row">SSL certificate</th><td>Valid</td><td>Expires March 15, 2027. Automatic renewal enabled.</td></tr>
+        <tr><th scope="row">Backups</th><td>Completed</td><td>Daily backups; restore tested on December 10.</td></tr>
+        <tr><th scope="row">Updates</th><td>Completed</td><td>CMS and plugins updated and checked.</td></tr>
+        <tr><th scope="row">Security headers</th><td>Good</td><td>Review content security policy next month.</td></tr>
+        <tr><th scope="row">Performance</th><td>Good</td><td>Homepage Largest Contentful Paint: 2.1 seconds.</td></tr>
+        <tr><th scope="row">Forms and links</th><td>Passed</td><td>Contact form tested; two broken links fixed.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Work completed</h2>
+    <ul>
+      <li>Backed up the website and applied scheduled updates.</li>
+      <li>Tested the contact form and confirmed message delivery.</li>
+      <li>Repaired two broken links on the services page.</li>
+    </ul>
+
+    <h2>Incidents</h2>
+    <p>No incidents reported during this period.</p>
+
+    <h2>Recommendations for next month</h2>
+    <ul>
+      <li>Compress recently uploaded images on the homepage.</li>
+      <li>Review and approve an update to the contact page opening hours.</li>
+    </ul>
+
+    <footer>
+      <p>Questions? Contact your-email@example.com</p>
+      <!-- The MIT License permits adapting this starter template while retaining the license notice. -->
+      <p>Starter template by <a href="https://carepulse.moyoti.win">CarePulse</a>. Find the full white-label 4-template pack and automated reports at carepulse.moyoti.win.</p>
+    </footer>
+  </main>
+  <script>
+    document.getElementById("print-report").addEventListener("click", function () {
+      window.print();
+    });
+  </script>
+</body>
+</html>
