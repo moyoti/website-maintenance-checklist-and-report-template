@@ -47,6 +47,10 @@ This repository is maintained by [CarePulse](https://carepulse.moyoti.win). The 
 
 **Regional pricing:** Buyers in eligible developing markets can get purchasing-power (PPP) discounts of up to 40% on eligible one-time products through [carepulse.moyoti.win](https://carepulse.moyoti.win) and [Gumroad](https://reinyo.gumroad.com). Subscriptions are not included in this discount.
 
+## Support & Contact
+
+Questions about these checklists, the report template, or CarePulse? Email [dqhreinyo@gmail.com](mailto:dqhreinyo@gmail.com) directly — no GitHub issue needed. Website: [https://carepulse.moyoti.win](https://carepulse.moyoti.win)
+
 ## Contributing
 
 Found an outdated check or have a useful addition? Open an issue or a pull request. Please remove client names and other private information before sharing examples.
