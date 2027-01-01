@@ -1,6 +1,6 @@
 # Website Maintenance Checklist and Client Report Template
 
-Stop billing hourly for client website upkeep — use these checklists and starter report template to launch $79–$299/mo website care plans.
+Show clients what you checked, what you fixed and what needs their approval. Start with a free [monthly report template](starter-template/monthly-report-starter.html) or [see a finished sample](https://carepulse.moyoti.win/r/demo-harbor-dental-report).
 
 A free, MIT-licensed starting point for freelance web developers and agencies. Use it to hand over a new website, audit an existing one, and show clients what you did each month.
 
@@ -14,11 +14,31 @@ A free, MIT-licensed starting point for freelance web developers and agencies. U
 
 **Need a branded report?** [Try the interactive demo](https://carepulse-template-demo.reinyo.workers.dev/) before buying anything. The starter above stays free.
 
+## Monthly website maintenance report for clients: a worked example
+
+A client asks, “What did we get for our monthly fee?” Here is a fictional example you can adapt.
+
+> **Checks:** 29 of 30 scheduled homepage checks passed. One timed out. The retest passed. These checks alone cannot tell us whether visitors saw an outage or how long it lasted.
+>
+> **Fix:** During a separate booking test, we found that the appointment button opened an old page. We updated the link and confirmed a test booking reached the inbox.
+>
+> **Your decision:** Should weekend appointments stay visible next month?
+
+### Manual reporting or CarePulse?
+
+| Task | With the free template | With CarePulse |
+| --- | --- | --- |
+| Gather results | Collect dated results from your own checks. | Use scheduled website checks as a starting point. |
+| Explain a fix | Write down what broke and how you verified the repair. | Add your own repair and retest notes. A successful page check does not prove a booking worked. |
+| Send the report | Edit the HTML, print to PDF and send it yourself. | Review the generated monthly report before sharing it. |
+
+For one occasional report, use the free file. If collecting results across sites takes longer than reviewing them, [try monitoring two sites free](https://carepulse.moyoti.win/pricing?ref=github_starter). No template purchase is required.
+
 ## How to use it
 
 1. **Launch a site:** Copy the launch checklist into your project or issue tracker and complete it before handing the site to the client.
 2. **Audit an existing site:** Run the audit checklist and turn any findings into a prioritized list for the client.
-3. **Set a monthly care plan:** Use your actual time, hosting costs, and support requirements to choose a price. The prices in the introduction are examples, not a guarantee of income.
+3. **Set a monthly care plan:** Use your actual time, hosting costs, and support requirements to choose a price.
 4. **Send a monthly report:** Open `starter-template/monthly-report-starter.html` in a text editor, replace the sample data, and print it to PDF from your browser.
 
 ### Suggested monthly routine
