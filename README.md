@@ -12,6 +12,8 @@ A free, MIT-licensed starting point for freelance web developers and agencies. U
 | [`checklists/client-website-audit-checklist.md`](checklists/client-website-audit-checklist.md) | 41 audit checks covering uptime and SSL, security headers, speed, broken links and SEO, forms and conversions, and backups. |
 | [`starter-template/monthly-report-starter.html`](starter-template/monthly-report-starter.html) | A single-file HTML monthly maintenance report with no dependencies and a print / save as PDF button. |
 
+**Need a branded report?** [Try the interactive demo](https://carepulse-template-demo.reinyo.workers.dev/) before buying anything. The starter above stays free.
+
 ## How to use it
 
 1. **Launch a site:** Copy the launch checklist into your project or issue tracker and complete it before handing the site to the client.
@@ -35,15 +37,16 @@ A free, MIT-licensed starting point for freelance web developers and agencies. U
 - [Website Maintenance Pricing Calculator](https://carepulse.moyoti.win/tools/maintenance-pricing-calculator)
 - [2026 Website Maintenance Pricing Guide](https://carepulse.moyoti.win/guides/website-maintenance-pricing-guide)
 
-## Want the Full White-Label Pack or Automated Monthly Reports?
+## Which CarePulse option fits your workflow?
 
-This repository is maintained by [CarePulse](https://carepulse.moyoti.win). The following paid options add more templates, business documents, or automated reporting.
+| If you need… | Start here |
+| --- | --- |
+| Editable HTML for client reports, pricing, launch checks and audits | [Preview the four templates](https://carepulse-template-demo.reinyo.workers.dev/) or [get the HTML pack on Creem ($19 once)](https://www.creem.io/product/prod_4e8J7JyUuzI9H9RtEhJsIh). |
+| A proposal, agreement and 17 client emails | [Website Care Plan Kit ($29 once)](https://www.creem.io/product/prod_70LPdKUlX7SO3gitNukerc). |
+| Documents for all three stages: audit, handover and ongoing care | Complete Freelance Web Care Bundle ($49 once): [Creem](https://www.creem.io/product/prod_5MZ5H8fppKm57IfvRCEu0o) or [Gumroad](https://reinyo.gumroad.com/l/jxjcqm?utm_source=github&utm_medium=readme&utm_campaign=care_starter). Choose one store. The $19 HTML pack is separate. |
+| Automated website checks and recurring client reports | [See a sample report](https://carepulse.moyoti.win/r/demo-harbor-dental-report) or [start with two sites free](https://carepulse.moyoti.win/pricing?ref=github_starter). Paid plans are subscriptions. |
 
-- [Live Interactive HTML5 Template Demo](https://carepulse-template-demo.reinyo.workers.dev/)
-- [Agency Care & Client Report HTML5 Template Pack ($19)](https://www.creem.io/product/prod_4e8J7JyUuzI9H9RtEhJsIh)
-- [Agency Website Care Plan Kit ($29 — Contract + Proposal + 17 Emails)](https://www.creem.io/product/prod_70LPdKUlX7SO3gitNukerc)
-- [Complete Freelance Web Care Bundle ($49 — All 3 Kits)](https://www.creem.io/product/prod_5MZ5H8fppKm57IfvRCEu0o)
-- [CarePulse Automated Monthly Monitoring & Branded Client Reports](https://carepulse.moyoti.win/pricing) — see the [live demo report](https://carepulse.moyoti.win/r/demo-harbor-dental-report).
+[CarePulse](https://carepulse.moyoti.win) maintains this repository. The downloads do not include a monitoring subscription.
 
 **Regional pricing:** Buyers in eligible developing markets can get purchasing-power (PPP) discounts of up to 40% on eligible one-time products through [carepulse.moyoti.win](https://carepulse.moyoti.win) and [Gumroad](https://reinyo.gumroad.com). Subscriptions are not included in this discount.
 
