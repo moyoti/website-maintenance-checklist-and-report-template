@@ -9,6 +9,7 @@ A free, MIT-licensed starting point for freelance web developers and agencies. U
 | File | Description |
 | --- | --- |
 | [`checklists/website-launch-handover-checklist.md`](checklists/website-launch-handover-checklist.md) | 44 launch checks covering pre-launch QA, DNS cutover, forms and email, security and backups, and client handover. |
+| [`checklists/restaurant-website-launch-checklist.md`](checklists/restaurant-website-launch-checklist.md) | Test a restaurant menu, hours, directions and booking flow on a phone. Includes a copyable handover note. |
 | [`checklists/client-website-audit-checklist.md`](checklists/client-website-audit-checklist.md) | 41 audit checks covering uptime and SSL, security headers, speed, broken links and SEO, forms and conversions, and backups. |
 | [`starter-template/monthly-report-starter.html`](starter-template/monthly-report-starter.html) | A single-file HTML monthly maintenance report with no dependencies and a print / save as PDF button. |
 
