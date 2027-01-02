@@ -39,7 +39,7 @@ For one occasional report, use the free file. If collecting results across sites
 1. **Launch a site:** Copy the launch checklist into your project or issue tracker and complete it before handing the site to the client.
 2. **Audit an existing site:** Run the audit checklist and turn any findings into a prioritized list for the client.
 3. **Set a monthly care plan:** Use your actual time, hosting costs, and support requirements to choose a price.
-4. **Send a monthly report:** Open `starter-template/monthly-report-starter.html` in a text editor, replace the sample data, and print it to PDF from your browser.
+4. **Send a monthly report:** Open the [HTML starter](starter-template/monthly-report-starter.html) on GitHub and choose **Download raw file** in the upper right. Replace the sample data in a text editor, save the file, then open it in your browser and choose **Print / Save as PDF**.
 
 ### Suggested monthly routine
 
